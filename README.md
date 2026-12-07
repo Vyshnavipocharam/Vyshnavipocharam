@@ -1,6 +1,6 @@
 
 # VYSHNAVI POCHARAM
-### Software Engineer | Java Developer | CSE (AI & ML)
+### Computer Science Graduate | Aspiring Java Full Stack Developer | AI & ML Enthusiast
 
 <p align="center">
   <a href="https://github.com/vyshnavipocharam">
