@@ -1,6 +1,6 @@
 
 # VYSHNAVI POCHARAM
-### Computer Science Graduate | Aspiring Java Full Stack Developer | AI & ML Enthusiast
+### Aspiring Java Full Stack Developer | AI & ML Enthusiast
 
 <p align="center">
   <a href="https://github.com/vyshnavipocharam">
