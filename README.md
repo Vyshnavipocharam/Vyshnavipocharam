@@ -89,16 +89,7 @@ Passionate about software development, problem-solving, and building efficient t
 
 ## FEATURED PROJECTS
 
-### 1. Fake Image Detection Using Deep Learning
-
-- Developed a deep learning-based system to detect manipulated and fake images using CNN and transfer learning techniques.
-- Implemented pretrained models such as ResNet and VGG16 for image classification.
-- Focused on detecting image splicing and copy-move forgery.
-- Used the FaceForensics++ dataset for model training and evaluation.
-
-**Technologies:** Python, Deep Learning, CNN, ResNet, VGG16, FaceForensics++.
-
-### 2. Early Prediction of Heart Attack (CHD Prediction)
+### 1. Early Prediction of Heart Attack (CHD Prediction)
 
 - Developed a deep learning-based prediction system to identify Coronary Heart Disease (CHD) risks at an early stage.
 - Implemented a hybrid O-SBGC-LSTM model to analyze health-related data.
@@ -106,7 +97,7 @@ Passionate about software development, problem-solving, and building efficient t
 
 **Technologies:** Deep Learning, O-SBGC-LSTM, EOA.
 
-### 3. College Task Management System
+### 2. College Task Management System
 
 - Developed a web-based task management application for students and staff.
 - Implemented task creation, assignment, tracking, and role-based access functionalities.
@@ -114,18 +105,6 @@ Passionate about software development, problem-solving, and building efficient t
 - Utilized XAMPP as the local development environment.
 
 **Technologies:** PHP, MySQL, HTML, CSS, XAMPP.
-
----
-
-## EDUCATION
-
-| Qualification | Institution | Performance |
-|---|---|---|
-| B.Tech – CSE (AI & ML) | G. Narayanamma Institute of Technology and Science | **8.45/10** |
-| Diploma – Computer Science | Government Polytechnic, Sangareddy | **8.7/10** |
-| SSC | Telangana State Model School, Sangareddy | **10/10** |
-
-**Graduation Year:** 2026
 
 ---
 
@@ -178,3 +157,4 @@ Passionate about software development, problem-solving, and building efficient t
 <p align="center">
   <b>Thank you for visiting my profile!</b>
 </p>
+
